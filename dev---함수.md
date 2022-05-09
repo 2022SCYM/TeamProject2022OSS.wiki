@@ -10,7 +10,7 @@ void write(Review** review)
 void read(Review* review)
 ```  
 해당 리뷰를 출력  
-해당 리뷰가 존재하지 않을경우 (`review`의 값이 `NULL`일 경우에는 데이터 없음을 출력)  
+해당 리뷰가 존재하지 않을경우 (`review`의 값이 `NULL`일 경우)에는 데이터 없음을 출력  
 `review` 출력할 Review 구조체의 포인터
   
 ##### edit
